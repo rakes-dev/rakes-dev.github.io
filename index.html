@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Rakesh Sardar, MCA student and software developer in Kolkata. Explore selected web application projects.">
+<title>Rakesh Sardar | Software Developer</title>
+<style>
+:root { color-scheme: dark; --bg:#101815; --panel:#18241f; --ink:#f1f4e9; --muted:#b4c5b9; --lime:#d5fa83; --line:#394b40; }
+* { box-sizing:border-box }
+html { scroll-behavior:smooth }
+body { margin:0; background:var(--bg); color:var(--ink); font:1rem/1.65 system-ui,sans-serif }
+a { color:inherit; text-underline-offset:.3em }
+a:hover { color:var(--lime) }
+a:focus-visible { outline:2px solid var(--lime); outline-offset:5px }
+.wrap { width:min(1120px,calc(100% - 3rem)); margin-inline:auto }
+header { border-bottom:1px solid var(--line) }
+header .wrap, footer .wrap { display:flex; align-items:center; justify-content:space-between; gap:1rem; flex-wrap:wrap; padding-block:1rem }
+nav { display:flex; gap:clamp(.75rem,3vw,2rem) }
+nav a,.brand { text-decoration:none }
+.brand { font-weight:750 }
+.hero { display:grid; grid-template-columns:minmax(0,1fr) minmax(230px, .52fr); align-items:center; gap:clamp(2rem,7vw,7rem); padding-block:clamp(4rem,9vw,8rem) }
+.kicker,.tag { font: .875rem/1.4 ui-monospace,monospace; color:var(--lime); letter-spacing:.04em }
+h1,h2,h3,p { margin:0 }
+h1 { font-size:clamp(3.5rem,9vw,8rem); line-height:.89; letter-spacing:-.085em; margin:.25em 0 }
+h2 { font-size:clamp(2.1rem,5vw,4rem); line-height:1.03; letter-spacing:-.055em }
+h3 { font-size:1.6rem; letter-spacing:-.025em }
+.lede { max-width:34rem; color:var(--muted); font-size:clamp(1.05rem,2vw,1.25rem) }
+.actions { display:flex; flex-wrap:wrap; align-items:center; gap:1.25rem; margin-top:1.6rem }
+.button { background:var(--lime); color:#17220e; display:inline-flex; padding:.65rem 1.15rem; border-radius:5px; text-decoration:none; font-weight:700 }
+.button:hover { color:#17220e; background:#e7ffac }
+.portrait { margin:0; padding:.8rem; border:1px solid var(--line); background:var(--panel); transform:rotate(3deg) }
+.portrait img { display:block; width:100%; aspect-ratio:1; object-fit:cover; background:#29392f }
+figcaption { padding:.6rem .2rem .1rem; color:var(--muted); font:.875rem ui-monospace,monospace }
+section { border-top:1px solid var(--line); padding-block:clamp(2.8rem,6vw,5rem) }
+.grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:1rem; margin-top:1.6rem }
+article { background:var(--panel); border:1px solid var(--line); border-radius:8px; padding:clamp(1.2rem,3vw,2rem); display:grid; align-content:start; gap:.55rem }
+article p,.about p { color:var(--muted) }
+article a { justify-self:start; margin-top:.35rem }
+.about { display:grid; grid-template-columns:1fr 1.4fr; gap:1.4rem }
+.tags { list-style:none; display:flex; flex-wrap:wrap; padding:0; gap:.55rem; margin:1.2rem 0 0 }
+.tags li { border:1px solid var(--line); border-radius:20px; padding:.25rem .75rem }
+footer { border-top:1px solid var(--line); color:var(--muted) }
+.skip { position:absolute; top:-5rem; left:1rem; padding:.5rem; background:var(--bg) }
+.skip:focus { top:.5rem }
+@media(max-width:650px) {
+ .hero,.grid,.about { grid-template-columns:1fr }
+ .portrait { width:min(75%,240px); margin-left:.4rem }
+ .wrap { width:calc(100% - 2rem) }
+}
+@media(prefers-reduced-motion:reduce) { html { scroll-behavior:auto } }
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="wrap"><a class="brand" href="#main">Rakesh Sardar</a><nav aria-label="Main"><a href="#work">Work</a><a href="#about">About</a><a href="#contact">Contact</a></nav></div></header>
+<main id="main" class="wrap">
+<div class="hero">
+<div><p class="kicker">Software developer · MCA student</p><h1>Rakesh<br>Sardar</h1><p class="lede">I build web applications and explore cloud engineering through hands-on projects.</p><div class="actions"><a class="button" href="#work">Explore my work</a><a href="https://github.com/rakes-dev">GitHub</a></div></div>
+<figure class="portrait"><img src="https://avatars.githubusercontent.com/u/97023689?v=4" width="350" height="350" alt="Rakesh Sardar’s GitHub profile picture"><figcaption>Kolkata, India</figcaption></figure>
+</div>
+<section id="work" aria-labelledby="work-title"><h2 id="work-title">Selected work</h2>
+<div class="grid">
+<article><span class="tag">Field operations</span><h3>FieldForce Pro</h3><p>A web application for location-based attendance and order management.</p><a href="https://github.com/rakes-dev/fieldforce-pro" aria-label="View FieldForce Pro source on GitHub">View source</a></article>
+<article><span class="tag">React · Spring Boot</span><h3>Car Rental</h3><p>A car rental web app with a React frontend and a Java Spring Boot backend.</p><a href="https://github.com/rakes-dev/Car-Rental" aria-label="View Car Rental source on GitHub">View source</a></article>
+</div></section>
+<section id="about" class="about" aria-labelledby="about-title"><h2 id="about-title">About me</h2><div><p>I’m an MCA student based in Kolkata with interests in web development and cloud engineering. I use projects to practice building across the frontend and backend.</p><ul class="tags" aria-label="Technologies"><li>Java</li><li>Python</li><li>Go</li><li>TypeScript</li><li>React</li><li>AWS</li></ul></div></section>
+<section id="contact" class="about" aria-labelledby="contact-title"><h2 id="contact-title">Get in touch</h2><div><p>Connect with me on LinkedIn or explore my public repositories on GitHub.</p><div class="actions"><a class="button" href="https://www.linkedin.com/in/rakesh-sardar-763a40217/">LinkedIn</a><a href="https://github.com/rakes-dev?tab=repositories">GitHub repositories</a></div></div></section>
+</main>
+<footer><div class="wrap"><span>Rakesh Sardar</span><a href="#main">Back to top</a></div></footer>
+</body>
+</html>
